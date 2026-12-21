@@ -1,0 +1,30 @@
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.box {
+    width: 300px;
+    min-height: 120px;
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid blue;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px gray;
+    text-align: center;
+}
+
+.box h2 {
+    color: darkgreen;
+}
+
+.box p {
+    color: #333333;
+}
